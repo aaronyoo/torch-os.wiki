@@ -4,7 +4,9 @@ This page contains a roadmap of the features I want to implement. I will try to 
 1. ~Write my own bootloader~
 2. ~Migrate to GRUB/multiboot~
 3. ~Write a basic logging utility that uses COM1 serial port~
-4. Set up a flat GDT
-5. Set up Paging (may have subtasks)
-6. Set up interrupts to handle keyboard + mouse input
-7. Set up filesystem (may have subtasks)
+4. ~Set up a flat GDT~
+5. ~Set up IDT~
+6. ~Set up Interrupt Service Routines (ISRs)~
+7. Give logf the ability to print numbers and hex numbers (surprisingly difficult)
+8. Set up Paging (may have subtasks)
+9. Set up filesystem (may have subtasks)
